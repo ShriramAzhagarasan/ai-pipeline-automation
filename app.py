@@ -649,9 +649,9 @@ with tab4:
 st.divider()
 st.markdown("""
 <div style='text-align: center; color: rgba(255,255,255,0.6); padding: 20px;'>
-    Built with ❤️ by Shriram Azhagarasan | 
-    <a href='#' style='color: #00d4aa;'>GitHub</a> | 
-    <a href='#' style='color: #00d4aa;'>LinkedIn</a> | 
-    <a href='#' style='color: #00d4aa;'>Portfolio</a>
+    Built with ❤️ by Shriram Azhagarasan |
+    <a href='https://github.com/ShriramAzhagarasan' target='_blank' style='color: #00d4aa;'>GitHub</a> |
+    <a href='https://www.linkedin.com/in/shriram-azhagarasan-613348114/' target='_blank' style='color: #00d4aa;'>LinkedIn</a> |
+    <a href='https://v0-portfolio-website-one-sable.vercel.app/' target='_blank' style='color: #00d4aa;'>Portfolio</a>
 </div>
 """, unsafe_allow_html=True)
