@@ -134,7 +134,7 @@ with st.sidebar:
     
     webhook_url = st.text_input(
         "N8N Webhook URL",
-        value="http://localhost:5678/webhook/madison-pipeline",
+        value="http://localhost:5678/webhook-test/madison-pipeline",
         help="Enter your N8N webhook endpoint"
     )
     
